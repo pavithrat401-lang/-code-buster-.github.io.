@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Medicart — Contact</title>
+
+  <style>
+    /* SAME STYLES (COPIED FROM HOME PAGE FOR PERFECT MATCH) */
+    :root{--accent:#0ea5a4;--bg:#0f1724;--card:#0b1220;--glass:rgba(255,255,255,0.04);--muted:#94a3b8}
+    *{box-sizing:border-box;font-family:Inter}
+    body{margin:0;background:linear-gradient(180deg,#071022,#071733);color:#e6eef6;min-height:100vh}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 32px;background:linear-gradient(90deg,rgba(14,165,164,0.06),transparent)}
+    .brand{display:flex;gap:12px;align-items:center}
+    nav a{color:var(--muted);margin:0 10px;text-decoration:none;font-weight:600}
+    nav a.active{color:white}
+    main{padding:28px 32px}
+
+    .contact-box{
+      background:var(--card);
+      padding:20px;
+      border-radius:14px;
+      max-width:500px;
+    }
+
+    input,textarea{
+      width:100%;
+      padding:10px;
+      border-radius:8px;
+      border:none;
+      background:#0d1a2b;
+      color:white;
+      margin-top:8px;
+    }
+
+    button{
+      background:var(--accent);
+      border:none;
+      padding:10px 16px;
+      border-radius:10px;
+      margin-top:12px;
+      cursor:pointer;
+      font-weight:bold;
+    }
+
+    footer{
+      text-align:center;
+      padding:20px;
+      margin-top:50px;
+      opacity:0.7;
+    }
+
+    /* CHATBOT (Same as home page) */
+    #chatbotBtn{position:fixed;bottom:20px;right:20px;background:#00e5ff;color:#04202b;width:70px;height:70px;border-radius:50%;font-size:35px;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:9999}
+    #chatWindow{position:fixed;bottom:110px;right:20px;width:300px;height:380px;background:#04131a;border-radius:12px;padding:12px;display:none;flex-direction:column;z-index:9999}
+    #chatWindow.open{display:flex}
+    .bot-msg{background:#003b48;padding:8px;border-radius:10px;margin:5px}
+    .user-msg{background:#005f73;padding:8px;border-radius:10px;margin:5px;text-align:right}
+    #voiceMic{background:#00e5ff;border:none;padding:10px;border-radius:10px;color:#04202b;margin-top:8px}
+  </style>
+
+</head>
+
+<body>
+<div class="brand">
+    <img src="download.png" class="brand-logo" alt="Logo">
+    <div class="brand-name"><h1><b>Medicart</b></h1></div>
+</div>
+<header>
+  
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="cart.html">Cart</a>
+    <a href="contact.html" class="active">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <h1>Contact Us</h1>
+  <p>We are here to help you anytime. Feel free to reach out!</p>
+
+  <div class="contact-box">
+      <label><b>Your Name</b></label>
+      <input type="text" placeholder="Enter your name">
+
+      <label><b>Email</b></label>
+      <input type="email" placeholder="Enter your email">
+
+      <label><b>Message</b></label>
+      <textarea rows="5" placeholder="Type your message here"></textarea>
+
+      <button>Send Message</button>
+  </div>
+</main>
+
+<footer><b>© Medicart</b></footer>
+
+<!-- CHATBOT -->
+<div id="chatbotBtn">
+    <img src="chatbot.gif" alt="Chatbot" />
+</div>
+
+<div id="chatWindow">
+    <div id="chatMessages"></div>
+    <button id="voiceMic">🎤 Speak</button>
+</div>
+
+<script src="voice.js"></script>
+</body>
+</html>
